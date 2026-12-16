@@ -1,0 +1,56 @@
+{
+  "date_kst": "2026-12-16",
+  "source_scenario_id": 8974024,
+  "bonus2_scenario_id": 9221003,
+  "bonus2_scenario_name": "미션3_보너스2_오류알림_중복방지",
+  "bonus2_url": "https://eu1.make.com/3866298/scenarios/9221003/edit",
+  "source_modified": false,
+  "bonus2_scheduled": false,
+  "input_sheet": "보너스2_입력",
+  "input_sheet_id": 330052,
+  "test_article_id": "BONUS2-20261216-OK-001",
+  "tests": [
+    {
+      "name": "정상 기사 최초 처리",
+      "run_id": "2269049e82014094ab7950cdc43f5536",
+      "started_kst": "2026-12-16 10:51:52",
+      "status": "Success",
+      "operations": 9,
+      "credits": 9.09,
+      "notion_page_id": "4389b989-8124-815f-bc65-fca0c4903644",
+      "record_status": "completed",
+      "alert_sent": false
+    },
+    {
+      "name": "시작 위치를 All로 되돌려 동일한 2행 재실행",
+      "description_ko": "시작 위치를 All로 되돌려 동일한 2행을 다시 읽음",
+      "run_id": "ba0385d514cb4dcea70ad8e4420f407a",
+      "started_kst": "2026-12-16 10:52:43",
+      "status": "Success",
+      "operations": 2,
+      "credits": 2,
+      "exists": true,
+      "filter_blocked_module": 24,
+      "ai_executed": false,
+      "notion_executed": false
+    }
+  ],
+  "monthly_calculation": {
+    "free_monthly_credits": 1000,
+    "normal_path_credits_measured": 9.09,
+    "normal_only_capacity": 110,
+    "final_error_path_verified": false
+  },
+  "notion_readback": {
+    "count": 1,
+    "has_more": false,
+    "page_url": "https://app.notion.com/p/4389b9898124815fbc65fca0c4903644",
+    "keyword": "선수",
+    "original_body_present": true,
+    "article_id_in_body": true
+  },
+  "email_connection": {
+    "status": "Google 로그인·권한 승인 대기",
+    "test_email_sent": false
+  }
+}

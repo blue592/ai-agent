@@ -1,4 +1,4 @@
-# 10초야구소식
+# 야구뉴스요약
 
 **본과정 미션 3 · 코딩 없이 내 일을 대신해 주는 AI Agent 만들기**
 
@@ -31,7 +31,7 @@
 | 01 | [비교분석보고서](비교분석보고서.md) | 같은 기사로 무엇을 비교했고 어떤 도구를 골랐나 |
 | 02 | [설계문서](설계문서.md) | 어떤 조건에서 시작되고 AI 요약은 어디에 저장되나 |
 | 03 | [한계기록서](한계기록서.md) | 어디에서 막혔고 코드를 붙여 보니 어떻게 됐나 |
-| 04 | [보너스 1 · 프롬프트 개선](보너스/보너스1_프롬프트개선.md) | 요약문만 받던 방식에 키워드를 추가한 이유 |
+| 04 | [보너스 1 · 프롬프트 개선](보너스/보너스1_프롬프트개선.md) | 같은 기사로 현재·수정 후 프롬프트를 실행한 결과와 핵심 정보 보존 비교 |
 | 05 | [보너스 2 · 오류 처리와 중복 방지](보너스/보너스2_오류처리및중복방지.md) | 중복 실행 결과와 오류 처리 설계, 월 사용량 계산 |
 | 06 | [보너스 3 · 웹 앱 배포](보너스/보너스3_웹앱배포.md) | 웹 앱으로 보여 줄 가상 기사와 배포 계획 |
 
@@ -40,13 +40,25 @@
 | 도구 | 바로가기 | 확인할 내용 |
 |---|---|---|
 | 구글 시트 | [가상뉴스 입력 시트](https://docs.google.com/spreadsheets/d/1DM15XBD5IqWHodehiCAbgnejNz6erU-cHbuisdaejls/edit?usp=sharing) | `미션3_수정후입력` 탭의 기사 제목과 본문 |
-| Make | [시나리오 실행 내역](https://eu1.make.com/3866298/scenarios/8974024/logs?showCheckRuns=true&showChangeLog=true) | 예약 실행과 요약·분류·노션 저장 과정 |
+| Make | [시나리오 편집기](https://eu1.make.com/3866298/scenarios/8974024/edit) · [실행 내역](https://eu1.make.com/3866298/scenarios/8974024/logs?showCheckRuns=true&showChangeLog=true) | 예약 실행과 요약·분류·노션 저장 과정 |
 | Zapier 원본 | [게시된 자동화](https://zapier.com/editor/388590493/published) | Google Sheets → AI → Paths → Notion 구성 |
 | Zapier v2 | [코드로 바꿔 본 버전 2](https://zapier.com/editor/389513731/draft) | 원본을 복사한 뒤 Code by Zapier로 단계를 줄여 본 구성 |
-| n8n | [제 PC에서 워크플로 열기](http://localhost:5678/workflow/Q4j6RvRyB6YCs6kc) | 구글 시트 트리거와 요약·분류·저장 구성 |
+| n8n | [Cloud Shell에서 접속 시작](https://shell.cloud.google.com) · [접속 순서와 오류 확인](한계기록서.md#n8n에-다시-들어가기-위한-접속-기록) | 기존 서버에 SSH 연결 후 구글 시트 트리거와 요약·분류·저장 구성 확인 |
 | 노션 | [도구별 결과 모음](https://app.notion.com/p/3-10-42c9b98981248122a733f5cc61d10316?source=copy_link) | [Make 결과](https://app.notion.com/p/42c9b9898124816aad63da6ca311cbc2) · [Zapier 결과](https://app.notion.com/p/42c9b989812481de9981d96e7af14278) · [n8n 결과](https://app.notion.com/p/42c9b989812481f0987aefb41617f346) |
 
-Make와 Zapier는 제가 작업한 계정으로 로그인해야 실행 화면을 볼 수 있습니다. 구글 시트와 노션은 공유 권한이 필요합니다. n8n은 제 PC에서 SSH 터널을 연결해야 열려서, 다른 PC에서도 결과를 볼 수 있도록 실행 화면 캡처와 노션 결과 링크를 남겼습니다.
+Make와 Zapier는 제가 작업한 계정으로 로그인해야 실행 화면을 볼 수 있습니다. 구글 시트와 노션은 공유 권한이 필요합니다. n8n은 기존 서버에 SSH로 연결한 뒤 열어야 해서, 접속 순서는 한계기록서에 적고 실행 화면 캡처와 노션 결과 링크도 함께 남겼습니다.
+
+### 실행 증빙과 결과물 바로가기
+
+| 확인한 작업 | 실행 기록 | 실제 결과물 |
+|---|---|---|
+| Make · 12월 15일 자동 실행 | [예약 실행 상세](https://eu1.make.com/3866298/scenarios/8974024/logs/4bcf5a5d375d4b9bb59431d1ace4243c) | [구단 기사 요약과 원문](https://app.notion.com/p/4379b989812481ecb7c6cf2c9bac5345) |
+| Zapier · 12월 15일 자동 실행 | [자동 실행 상세](https://zapier.com/editor/388590493/run/01c2478b-7fd6-aa44-3629-2cdf23309d24/388590493/run-details?sidebar=runs) | [같은 구단 기사 요약과 원문](https://app.notion.com/p/4379b989812481e697e0f0eb06475c5b) |
+| n8n · 12월 16일 복구 후 수동 실행 #2669 | [인증·실행 검증 기록](실행증빙/n8n_복구검증_20261216.json) | [선수](https://app.notion.com/p/4379b989812481748f21fdc449b660b5) · [경기](https://app.notion.com/p/4379b989812481679a78fe19e5d7f193) · [구단](https://app.notion.com/p/4379b98981248167bbf3d61f0c9ee12c) |
+| 보너스 1 · 같은 기사로 프롬프트 A/B 실행 | [실행 기록·결과 6건 비교](보너스/보너스1_프롬프트개선.md) | [실제 저장값 6건](보너스/자료/보너스1_20261216/실제결과_6건.json) |
+| 보너스 2 · 같은 행 재실행 | [최초 처리·중복 차단 캡처](보너스/보너스2_오류처리및중복방지.md) | [한 건만 저장된 선수 기사](https://app.notion.com/p/4389b9898124815fbc65fca0c4903644) |
+
+구성 화면, 실행 이력, 최종 저장 결과는 [실행 증빙 목록](실행증빙/README.md)에 모았습니다. Make 수정 전·수정 후·최종, Zapier 원본, n8n 초안 캡처도 여기서 바로 열 수 있습니다. n8n은 12월 16일 새 행 감지와 수동 저장을 각각 확인했으며, 복구 후 새 기사가 자동으로 끝까지 저장된 시험과는 구분했습니다.
 
 ## 4. 제출 폴더 구조
 
@@ -56,6 +68,7 @@ ai-agent/
 ├── 비교분석보고서.md
 ├── 설계문서.md
 ├── 한계기록서.md
+├── 실행증빙/                 # 실행별 검증 기록과 캡처·결과 링크
 ├── 스크린샷/
 │   ├── 프로젝트1/
 │   ├── 프로젝트2/

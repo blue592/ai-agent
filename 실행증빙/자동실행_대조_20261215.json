@@ -1,0 +1,34 @@
+{
+  "checkedAt": "2026-12-15 17:13:40",
+  "manualExecution": false,
+  "dataAdded": false,
+  "workflowSettingsChanged": false,
+  "make": {
+    "runId": "4bcf5a5d375d4b9bb59431d1ace4243c",
+    "startedKST": "2026-12-15 16:50:41",
+    "trigger": "Schedule",
+    "success": true,
+    "operations": 5,
+    "credits": 5.23,
+    "pageId": "4379b989812481ecb7c6cf2c9bac5345"
+  },
+  "zapier": {
+    "runId": "01c2478b-7fd6-aa44-3629-2cdf23309d24",
+    "startedKST": "2026-12-15 16:10:37",
+    "sourceRow": 11,
+    "inputId": "NEWS-20261215-003",
+    "success": true,
+    "tasks": 2,
+    "test": false,
+    "keyword": "구단",
+    "pageId": "4379b989812481e697e0f0eb06475c5b"
+  },
+  "n8n": {
+    "notionLatestDate": "2026-12-05",
+    "notionRowCount": 6,
+    "todayResultVerified": false,
+    "oldCloudShellAddressStatus": "HTTP 404",
+    "vmStatus": "RUNNING",
+    "editorUrlVerified": false
+  }
+}

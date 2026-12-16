@@ -1,0 +1,88 @@
+{
+  "verifiedAtKst": "2026-12-16T01:19:25+09:00",
+  "workflow": {
+    "id": "Q4j6RvRyB6YCs6kc",
+    "name": "미션 3 야구뉴스 자동 요약",
+    "active": true,
+    "draftMatchesPublished": true,
+    "nodeCount": 18,
+    "manualTriggerCount": 0,
+    "googleSheetsTriggerCount": 1,
+    "pollMode": "everyMinute",
+    "event": "rowAdded",
+    "model": "gpt-6-luna",
+    "temporaryRangeRemoved": true,
+    "danglingConnections": []
+  },
+  "privacy": {
+    "userCount": 1,
+    "bind": "127.0.0.1:5678",
+    "healthHttp": 200,
+    "unauthenticatedWorkflowsHttp": 401
+  },
+  "googleCredentials": {
+    "personalMode": true,
+    "refreshHttp": [
+      200,
+      200
+    ],
+    "sheetsReadHttp": [
+      200,
+      200
+    ]
+  },
+  "runs": {
+    "automaticTrigger": {
+      "id": 2666,
+      "mode": "trigger",
+      "detectedRows": 4,
+      "finalNotionWrites": 0,
+      "downstreamError": "gpt-5-nano retired / model_not_found"
+    },
+    "existingInputReprocess": {
+      "id": 2669,
+      "mode": "manual",
+      "articleIds": [
+        "NEWS-20261215-001",
+        "NEWS-20261215-002",
+        "NEWS-20261215-003"
+      ],
+      "status": "success",
+      "notionPagesCreated": 3,
+      "durationSeconds": 12.259
+    }
+  },
+  "contentVerification": {
+    "spreadsheetUnchanged": true,
+    "spreadsheetModifiedAt": "2026-12-15T07:08:04.448Z",
+    "checks": [
+      {
+        "articleId": "NEWS-20261215-001",
+        "expectedCategory": "선수",
+        "savedCategory": "선수",
+        "savedDate": "2026-12-16",
+        "summaryLength": 91,
+        "originalBodyExactMatch": true,
+        "notionUrl": "https://app.notion.com/p/4379b989812481748f21fdc449b660b5"
+      },
+      {
+        "articleId": "NEWS-20261215-002",
+        "expectedCategory": "경기",
+        "savedCategory": "경기",
+        "savedDate": "2026-12-16",
+        "summaryLength": 91,
+        "originalBodyExactMatch": true,
+        "notionUrl": "https://app.notion.com/p/4379b989812481679a78fe19e5d7f193"
+      },
+      {
+        "articleId": "NEWS-20261215-003",
+        "expectedCategory": "구단",
+        "savedCategory": "구단",
+        "savedDate": "2026-12-16",
+        "summaryLength": 103,
+        "originalBodyExactMatch": true,
+        "notionUrl": "https://app.notion.com/p/4379b98981248167bbf3d61f0c9ee12c"
+      }
+    ]
+  }
+}
