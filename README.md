@@ -35,6 +35,19 @@
 | 05 | [보너스 2 · 오류 처리와 중복 방지](보너스/보너스2_오류처리및중복방지.md) | 중복 실행 결과와 오류 처리 설계, 월 사용량 계산 |
 | 06 | [보너스 3 · 웹 앱 배포](보너스/보너스3_웹앱배포.md) | 웹 앱으로 보여 줄 가상 기사와 배포 계획 |
 
+### 도구별 바로가기
+
+| 도구 | 바로가기 | 확인할 내용 |
+|---|---|---|
+| 구글 시트 | [가상뉴스 입력 시트](https://docs.google.com/spreadsheets/d/1DM15XBD5IqWHodehiCAbgnejNz6erU-cHbuisdaejls/edit?usp=sharing) | `미션3_수정후입력` 탭의 기사 제목과 본문 |
+| Make | [시나리오 실행 내역](https://eu1.make.com/3866298/scenarios/8974024/logs?showCheckRuns=true&showChangeLog=true) | 예약 실행과 요약·분류·노션 저장 과정 |
+| Zapier 원본 | [게시된 자동화](https://zapier.com/editor/388590493/published) | Google Sheets → AI → Paths → Notion 구성 |
+| Zapier v2 | [코드로 바꿔 본 버전 2](https://zapier.com/editor/389513731/draft) | 원본을 복사한 뒤 Code by Zapier로 단계를 줄여 본 구성 |
+| n8n | [제 PC에서 워크플로 열기](http://localhost:5678/workflow/Q4j6RvRyB6YCs6kc) | 구글 시트 트리거와 요약·분류·저장 구성 |
+| 노션 | [도구별 결과 모음](https://app.notion.com/p/3-10-42c9b98981248122a733f5cc61d10316?source=copy_link) | [Make 결과](https://app.notion.com/p/42c9b9898124816aad63da6ca311cbc2) · [Zapier 결과](https://app.notion.com/p/42c9b989812481de9981d96e7af14278) · [n8n 결과](https://app.notion.com/p/42c9b989812481f0987aefb41617f346) |
+
+Make와 Zapier는 제가 작업한 계정으로 로그인해야 실행 화면을 볼 수 있습니다. 구글 시트와 노션은 공유 권한이 필요합니다. n8n은 제 PC에서 SSH 터널을 연결해야 열려서, 다른 PC에서도 결과를 볼 수 있도록 실행 화면 캡처와 노션 결과 링크를 남겼습니다.
+
 ## 4. 제출 폴더 구조
 
 ```text
