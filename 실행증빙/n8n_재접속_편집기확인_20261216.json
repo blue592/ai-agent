@@ -1,0 +1,31 @@
+{
+  "verifiedAtKst": "2026-12-16T12:22:20+09:00",
+  "verificationScope": "server_connection_and_editor_display",
+  "server": "n8n-server",
+  "serverRunning": true,
+  "temporarySshTunnelMinutes": 30,
+  "webPreviewPort": 5678,
+  "authenticated": true,
+  "workflowName": "미션 3 야구뉴스 자동 요약",
+  "workflowId": "Q4j6RvRyB6YCs6kc",
+  "editorPath": "/workflow/Q4j6RvRyB6YCs6kc",
+  "editorVisible": true,
+  "publishedIndicatorVisible": true,
+  "verifiedVisibleFlow": [
+    "새 가상뉴스 행 추가",
+    "GPT 두 문장 요약",
+    "선수 분기",
+    "구단 분기",
+    "경기 분기",
+    "Notion 선수 저장",
+    "Notion 구단 저장",
+    "Notion 경기 저장"
+  ],
+  "nodeIconsAndConnectionsVisible": true,
+  "userConfirmedEditorAccessible": true,
+  "manualWorkflowExecutionStarted": false,
+  "workflowSavedOrPublishedDuringCheck": false,
+  "executionResultsReference": "n8n_복구검증_20261216.json",
+  "privateServerIdentifiersOmitted": true,
+  "temporaryPreviewUrlOmitted": true
+}
