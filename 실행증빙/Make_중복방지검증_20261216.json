@@ -5,7 +5,7 @@
   "bonus2_scenario_name": "미션3_보너스2_오류알림_중복방지",
   "bonus2_url": "https://eu1.make.com/3866298/scenarios/9221003/edit",
   "source_modified": false,
-  "bonus2_scheduled": false,
+  "bonus2_scheduled": true,
   "input_sheet": "보너스2_입력",
   "input_sheet_id": 330052,
   "test_article_id": "BONUS2-20261216-OK-001",
@@ -33,25 +33,121 @@
       "filter_blocked_module": 24,
       "ai_executed": false,
       "notion_executed": false
+    },
+    {
+      "name": "JSON 오류·검토 대기·메일 발송",
+      "run_id": "f8b5889da2cd438480f797cee744338b",
+      "started_kst": "2026-12-16 11:18:00",
+      "status": "Success",
+      "operations": 8,
+      "credits": 8.14,
+      "article_id": "BONUS2-20261216-ERR-001",
+      "record_status": "review_pending",
+      "failed_stage": "JSON 해석",
+      "error_message": "Source is not valid JSON.",
+      "alert_sent": true,
+      "notion_executed": false
+    },
+    {
+      "name": "같은 오류 입력 Replay",
+      "run_id": "4bbda492694d4aa49f8bce450f3df335",
+      "source_run_id": "f8b5889da2cd438480f797cee744338b",
+      "started_kst": "2026-12-16 11:19:47",
+      "status": "Success",
+      "operations": 2,
+      "credits": 2,
+      "exists": true,
+      "article_id": "BONUS2-20261216-ERR-001",
+      "filter_blocked_module": 24,
+      "ai_executed": false,
+      "notion_executed": false,
+      "email_executed": false
+    },
+    {
+      "name": "정상 설정 복구 후 구단 기사",
+      "run_id": "8f2e9d95da2f4eab92abbce3502cf1a8",
+      "started_kst": "2026-12-16 11:24:36",
+      "status": "Success",
+      "operations": 9,
+      "credits": 9.11,
+      "article_id": "BONUS2-20261216-OK-002",
+      "notion_page_id": "4389b989-8124-813d-b090-d1cd806ac98f",
+      "keyword": "구단"
+    },
+    {
+      "name": "새 행 없는 조회",
+      "run_id": "2b88bac77dda491bb8c60f36509f3765",
+      "started_kst": "2026-12-16 11:25:04",
+      "status": "Success",
+      "operations": 1,
+      "credits": 0
     }
   ],
   "monthly_calculation": {
     "free_monthly_credits": 1000,
-    "normal_path_credits_measured": 9.09,
-    "normal_only_capacity": 110,
-    "final_error_path_verified": false
+    "normal_path_credits_measured": 9.11,
+    "normal_path_samples": [
+      9.09,
+      9.11
+    ],
+    "normal_only_capacity": 109,
+    "reserved_credits": 100,
+    "capacity_with_reserve": 98,
+    "duplicate_run_credits": 2,
+    "measured_json_error_credits": 8.14,
+    "measured_empty_poll_credits": 0,
+    "poll_opportunities_30_days": 2880,
+    "final_error_path_verified": true,
+    "assumption": "이번 입력·모델·측정값 기준. 다른 시나리오 사용량과 오류·중복 실행 비용은 같은 월 한도에서 차감."
   },
   "notion_readback": {
-    "count": 1,
+    "count": 2,
     "has_more": false,
-    "page_url": "https://app.notion.com/p/4389b9898124815fbc65fca0c4903644",
-    "keyword": "선수",
+    "pages": [
+      {
+        "article_id": "BONUS2-20261216-OK-001",
+        "url": "https://app.notion.com/p/4389b9898124815fbc65fca0c4903644",
+        "keyword": "선수"
+      },
+      {
+        "article_id": "BONUS2-20261216-OK-002",
+        "url": "https://app.notion.com/p/4389b9898124813db090d1cd806ac98f",
+        "keyword": "구단"
+      }
+    ],
     "original_body_present": true,
-    "article_id_in_body": true
+    "article_id_in_body": true,
+    "normal_001_count_after_replay": 1
   },
   "email_connection": {
-    "status": "Google 로그인·권한 승인 대기",
-    "test_email_sent": false
+    "name": "미션3_보너스2_오류알림_Gmail",
+    "status": "연결 완료",
+    "test_email_sent": true,
+    "message_count_before_replay": 1,
+    "message_count_after_replay": 1,
+    "received_kst": "2026-12-16 11:18:03",
+    "labels": [
+      "SENT",
+      "INBOX"
+    ],
+    "subject": "[보너스2 오류] BONUS2-20261216-ERR-001 · JSON 해석"
   },
-  "snapshotScope": "11:00까지의 정상·동일행 시험 기록. 뒤의 이메일 연결·오류 시험은 Make_오류알림검증_20261216.json 참조"
+  "snapshotScope": "2026-12-16 최초 정상 처리·동일 행 재실행·JSON 오류 알림·Replay·복구 후 구단 처리와 최종 15분 Active 상태를 합친 기록",
+  "schedule_minutes": 15,
+  "datastore_id": 299751,
+  "error_test_article_id": "BONUS2-20261216-ERR-001",
+  "final_control_article_id": "BONUS2-20261216-OK-002",
+  "restored_json_input": "{{9.result}}",
+  "coverage": {
+    "runtime_error_test": "JSON 해석 오류 한 건",
+    "other_error_routes": "설정 확인",
+    "automatic_retry_implemented": false,
+    "alternative_route": "검토 대기 기록·메일·발송 완료 기록·Skip",
+    "concurrent_fault_injection_tested": false,
+    "bonus2_auto_schedule_state": "Active",
+    "bonus2_runtime_test_modes": [
+      "Manual",
+      "Replay"
+    ]
+  }
 }
