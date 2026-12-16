@@ -32,7 +32,7 @@
 | 02 | [설계문서](설계문서.md) | 어떤 조건에서 시작되고 AI 요약은 어디에 저장되나 |
 | 03 | [한계기록서](한계기록서.md) | 어디에서 막혔고 코드를 붙여 보니 어떻게 됐나 |
 | 04 | [보너스 1 · 프롬프트 개선](보너스/보너스1_프롬프트개선.md) | 같은 기사로 현재·수정 후 프롬프트를 실행한 결과와 핵심 정보 보존 비교 |
-| 05 | [보너스 2 · 오류 처리와 중복 방지](보너스/보너스2_오류처리및중복방지.md) | 중복 실행 결과와 오류 처리 설계, 월 사용량 계산 |
+| 05 | [보너스 2 · 오류 처리와 중복 방지](보너스/보너스2_오류처리및중복방지.md) | 오류 메일 수신·중복 차단 시험과 최종 월 사용량 계산 |
 | 06 | [보너스 3 · 웹 앱 배포](보너스/보너스3_웹앱배포.md) | 기존 초안으로 웹 앱 버전 1 배포, 주소·실행 결과·접근 범위 확인 |
 
 ### 도구별 바로가기
@@ -44,6 +44,7 @@
 | Zapier 원본 | [게시된 자동화](https://zapier.com/editor/388590493/published) | Google Sheets → AI → Paths → Notion 구성 |
 | Zapier v2 | [코드로 바꿔 본 버전 2](https://zapier.com/editor/389513731/draft) | 원본을 복사한 뒤 Code by Zapier로 단계를 줄여 본 구성 |
 | n8n | [Cloud Shell에서 접속 시작](https://shell.cloud.google.com) · [접속 순서와 오류 확인](한계기록서.md#n8n에-다시-들어가기-위한-접속-기록) | 기존 서버에 SSH 연결 후 구글 시트 트리거와 요약·분류·저장 구성 확인 |
+| Google Apps Script | [웹 앱 코드 편집기](https://script.google.com/home/projects/1RV-nALf-Q29k8eNEavhqeL_6ZFAQpqUd-i9ijt_jCTbZQONG6SeQV-nY/edit) · [배포한 웹 앱](https://script.google.com/macros/s/AKfycbxxsWJ9oOxVz_9YGr4QEo68T51UsgFRbJ0Ht69DjQOOcFaBqn91rT3xYY-dEgxnP3nOsA/exec) | 버전 1, 접근 범위는 나만. 배포한 Google 계정으로 로그인 |
 | 노션 | [도구별 결과 모음](https://app.notion.com/p/3-10-42c9b98981248122a733f5cc61d10316?source=copy_link) | [Make 결과](https://app.notion.com/p/42c9b9898124816aad63da6ca311cbc2) · [Zapier 결과](https://app.notion.com/p/42c9b989812481de9981d96e7af14278) · [n8n 결과](https://app.notion.com/p/42c9b989812481f0987aefb41617f346) |
 
 Make와 Zapier는 제가 작업한 계정으로 로그인해야 실행 화면을 볼 수 있습니다. 구글 시트와 노션은 공유 권한이 필요합니다. n8n은 기존 서버에 SSH로 연결한 뒤 열어야 해서, 접속 순서는 한계기록서에 적고 실행 화면 캡처와 노션 결과 링크도 함께 남겼습니다.
@@ -56,7 +57,8 @@ Make와 Zapier는 제가 작업한 계정으로 로그인해야 실행 화면을
 | Zapier · 12월 15일 자동 실행 | [자동 실행 상세](https://zapier.com/editor/388590493/run/01c2478b-7fd6-aa44-3629-2cdf23309d24/388590493/run-details?sidebar=runs) | [같은 구단 기사 요약과 원문](https://app.notion.com/p/4379b989812481e697e0f0eb06475c5b) |
 | n8n · 12월 16일 복구 후 수동 실행 #2669 | [인증·실행 검증 기록](실행증빙/n8n_복구검증_20261216.json) | [선수](https://app.notion.com/p/4379b989812481748f21fdc449b660b5) · [경기](https://app.notion.com/p/4379b989812481679a78fe19e5d7f193) · [구단](https://app.notion.com/p/4379b98981248167bbf3d61f0c9ee12c) |
 | 보너스 1 · 같은 기사로 프롬프트 A/B 실행 | [실행 기록·결과 6건 비교](보너스/보너스1_프롬프트개선.md) | [실제 저장값 6건](보너스/자료/보너스1_20261216/실제결과_6건.json) |
-| 보너스 2 · 같은 행 재실행 | [최초 처리·중복 차단 캡처](보너스/보너스2_오류처리및중복방지.md) | [한 건만 저장된 선수 기사](https://app.notion.com/p/4389b9898124815fbc65fca0c4903644) |
+| 보너스 3 · 웹 앱 버전 1 | [배포·화면·접근 범위 증빙](보너스/보너스3_웹앱배포.md) | [야구뉴스요약 웹 앱](https://script.google.com/macros/s/AKfycbxxsWJ9oOxVz_9YGr4QEo68T51UsgFRbJ0Ht69DjQOOcFaBqn91rT3xYY-dEgxnP3nOsA/exec) · 배포 계정만 열람 |
+| 보너스 2 · 오류 알림·재실행 | [수신 메일·중복 차단 캡처](보너스/보너스2_오류처리및중복방지.md) | [한 건만 저장된 선수 기사](https://app.notion.com/p/4389b9898124815fbc65fca0c4903644) |
 
 구성 화면, 실행 이력, 최종 저장 결과는 [실행 증빙 목록](실행증빙/README.md)에 모았습니다. Make 수정 전·수정 후·최종, Zapier 원본, n8n 초안 캡처도 여기서 바로 열 수 있습니다. n8n은 12월 16일 새 행 감지와 수동 저장을 각각 확인했으며, 복구 후 새 기사가 자동으로 끝까지 저장된 시험과는 구분했습니다.
 

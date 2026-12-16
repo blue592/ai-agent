@@ -25,8 +25,34 @@
     "exists": true,
     "additionalAiOrNotionOrEmail": false
   },
-  "receiptEvidence": "사용자가 제공한 메일 목록·본문 캡처",
+  "receiptEvidence": "휴대전화 메일 목록·본문 캡처 및 Gmail 메시지 ID 대조",
   "restoredJsonInput": "{{9.result}}",
-  "scheduled": false,
-  "sourceScenarioChanged": false
+  "scheduled": true,
+  "sourceScenarioChanged": false,
+  "scheduleMinutes": 15,
+  "receivedKst": "2026-12-16 11:18:03",
+  "mailMessageId": "1a27ca47a9caea74",
+  "mailCountBeforeReplay": 1,
+  "mailCountAfterReplay": 1,
+  "finalControl": {
+    "id": "8f2e9d95da2f4eab92abbce3502cf1a8",
+    "startedKst": "2026-12-16 11:24:36",
+    "articleId": "BONUS2-20261216-OK-002",
+    "operations": 9,
+    "credits": 9.11,
+    "notionPage": "https://app.notion.com/p/4389b9898124813db090d1cd806ac98f"
+  },
+  "scheduledScope": "scheduled=false는 오류 시험 당시 상태. 이후 최종 활성 상태는 followupRecovery 참조",
+  "followupRecovery": {
+    "normalManualRunStartedKst": "2026-12-16 11:24:36",
+    "status": "Success",
+    "durationSeconds": 2,
+    "operations": 9,
+    "credits": 9.11,
+    "emptyReadStartedKst": "2026-12-16 11:25:04",
+    "emptyReadCredits": 0,
+    "finalScheduleIntervalMinutes": 15,
+    "finalScheduleActiveObserved": true,
+    "normalOnlyMonthlyEstimate": 109
+  }
 }
