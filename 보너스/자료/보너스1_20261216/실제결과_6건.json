@@ -55,12 +55,12 @@
   "B": [
     {
       "article": "NEWS-20261215-001",
-      "핵심요약": "[가상뉴스] 단풍 서도윤이 생애 첫 정규시즌 MVP에 선정됐다. 139경기 타율 0.336, 34홈런·37도루로 30홈런-30도루를 달성했다.",
+      "핵심요약": "[가상뉴스] 단풍 베어스 서도윤이 프로 데뷔 후 처음으로 정규시즌 MVP에 선정됐다. 올 시즌 139경기에서 타율 0.336, 178안타·34홈런·112타점·126득점·37도루를 기록했다.",
       "키워드": "선수",
-      "notionPageId": "4389b989-8124-81cf-b32c-e4e7b2089c94",
+      "notionPageId": "4389b989-8124-81bb-9e4c-fb20a3675c56",
       "version": "B",
-      "charactersWithSpaces": 79,
-      "notionUrl": "https://app.notion.com/p/4389b989812481cfb32ce4e7b2089c94?pvs=204",
+      "charactersWithSpaces": 105,
+      "notionUrl": "https://app.notion.com/p/4389b989812481bb9e4cfb20a3675c56?pvs=204",
       "expectedKeyword": "선수",
       "notionSummaryMatches": true,
       "notionKeywordMatches": true,
@@ -72,12 +72,12 @@
     },
     {
       "article": "NEWS-20261215-002",
-      "핵심요약": "[가상뉴스] 해솔이 8회 결승 2루타로 새봄에 7대5 역전승을 거두고 챔피언결정전 우승을 확정했다. 7전 4승제 시리즈를 4승 1패로 마쳐 통합 우승을 달성했다.",
+      "핵심요약": "[가상뉴스] 해솔이 챔피언결정전 5차전에서 새봄을 7대5로 꺾고 통합 우승을 확정했다. 해솔은 7전 4승제 시리즈에서 4승 1패를 기록했다.",
       "키워드": "경기",
-      "notionPageId": "4389b989-8124-817d-b818-e9cb019f70fa",
+      "notionPageId": "4389b989-8124-8119-bc2c-e652f31fcd59",
       "version": "B",
-      "charactersWithSpaces": 90,
-      "notionUrl": "https://app.notion.com/p/4389b9898124817db818e9cb019f70fa?pvs=204",
+      "charactersWithSpaces": 78,
+      "notionUrl": "https://app.notion.com/p/4389b98981248119bc2ce652f31fcd59?pvs=204",
       "expectedKeyword": "경기",
       "notionSummaryMatches": true,
       "notionKeywordMatches": true,
@@ -89,12 +89,12 @@
     },
     {
       "article": "NEWS-20261215-003",
-      "핵심요약": "[가상뉴스] 푸른항 하버스가 정민석 전 수석코치를 신임 감독으로 선임했다. 계약은 2년 보장에 구단의 1년 연장 옵션이 붙으며, 보장액 13억원·최대 18억원이다.",
+      "핵심요약": "[가상뉴스] 푸른항 하버스가 정민석 전 수석코치를 신임 감독으로 선임했다. 계약은 2년 보장에 구단의 1년 연장 조건을 더한 2+1년이며, 연장 조건 이행 시 총액은 최대 18억원이다.",
       "키워드": "구단",
-      "notionPageId": "4389b989-8124-811c-927b-e80cfc327964",
+      "notionPageId": "4389b989-8124-81da-a3ec-f3cea79523bc",
       "version": "B",
-      "charactersWithSpaces": 91,
-      "notionUrl": "https://app.notion.com/p/4389b9898124811c927be80cfc327964?pvs=204",
+      "charactersWithSpaces": 103,
+      "notionUrl": "https://app.notion.com/p/4389b989812481daa3ecf3cea79523bc?pvs=204",
       "expectedKeyword": "구단",
       "notionSummaryMatches": true,
       "notionKeywordMatches": true,
@@ -102,7 +102,7 @@
       "notionDate": "2026-12-16",
       "sourceRow": 11,
       "sourceTitleBodySha256": "2c5310b7fc60ac8316cb9750bb7a7107495c58b010d0833ed18dc1524052690d",
-      "hasExplicitlyUnstatedComputedAmount": true
+      "hasExplicitlyUnstatedComputedAmount": false
     }
   ]
 }

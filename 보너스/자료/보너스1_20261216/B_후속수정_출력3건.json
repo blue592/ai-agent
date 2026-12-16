@@ -1,24 +1,47 @@
 {
-  "scope": "B판 후속 수정 출력. 첫 비교 10:46:25 실행과 별도이며 사용량·재조회 검증을 대체하지 않음",
-  "outputCreatedKstMinute": "2026-12-16 11:11",
+  "scope": "첫 비교 10:46:25와 구분한 B판 후속 수정 실행",
+  "run": {
+    "scenarioId": 9221084,
+    "runId": "f82e3c3b0c7342a39c9e5c0690e9e878",
+    "startedKST": "2026-12-16 11:11:32",
+    "durationSeconds": 10,
+    "operations": 13,
+    "credits": 13.94,
+    "status": "Success",
+    "trigger": "Manual",
+    "promptRevision": 2
+  },
+  "allInputFieldsIdenticalToA": true,
   "results": [
     {
       "article": "NEWS-20261215-001",
       "핵심요약": "[가상뉴스] 단풍 베어스 서도윤이 프로 데뷔 후 처음으로 정규시즌 MVP에 선정됐다. 올 시즌 139경기에서 타율 0.336, 178안타·34홈런·112타점·126득점·37도루를 기록했다.",
       "키워드": "선수",
-      "notionPageId": "4389b989-8124-81bb-9e4c-fb20a3675c56"
+      "notionPageId": "4389b989-8124-81bb-9e4c-fb20a3675c56",
+      "charactersWithSpaces": 105,
+      "notionSummaryMatches": true,
+      "originalBodyExactMatch": true,
+      "notionUrl": "https://app.notion.com/p/4389b989812481bb9e4cfb20a3675c56"
     },
     {
       "article": "NEWS-20261215-002",
       "핵심요약": "[가상뉴스] 해솔이 챔피언결정전 5차전에서 새봄을 7대5로 꺾고 통합 우승을 확정했다. 해솔은 7전 4승제 시리즈에서 4승 1패를 기록했다.",
       "키워드": "경기",
-      "notionPageId": "4389b989-8124-8119-bc2c-e652f31fcd59"
+      "notionPageId": "4389b989-8124-8119-bc2c-e652f31fcd59",
+      "charactersWithSpaces": 78,
+      "notionSummaryMatches": true,
+      "originalBodyExactMatch": true,
+      "notionUrl": "https://app.notion.com/p/4389b98981248119bc2ce652f31fcd59"
     },
     {
       "article": "NEWS-20261215-003",
       "핵심요약": "[가상뉴스] 푸른항 하버스가 정민석 전 수석코치를 신임 감독으로 선임했다. 계약은 2년 보장에 구단의 1년 연장 조건을 더한 2+1년이며, 연장 조건 이행 시 총액은 최대 18억원이다.",
       "키워드": "구단",
-      "notionPageId": "4389b989-8124-81da-a3ec-f3cea79523bc"
+      "notionPageId": "4389b989-8124-81da-a3ec-f3cea79523bc",
+      "charactersWithSpaces": 103,
+      "notionSummaryMatches": true,
+      "originalBodyExactMatch": true,
+      "notionUrl": "https://app.notion.com/p/4389b989812481daa3ecf3cea79523bc"
     }
   ]
 }

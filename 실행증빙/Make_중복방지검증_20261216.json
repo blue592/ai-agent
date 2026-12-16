@@ -52,5 +52,6 @@
   "email_connection": {
     "status": "Google 로그인·권한 승인 대기",
     "test_email_sent": false
-  }
+  },
+  "snapshotScope": "11:00까지의 정상·동일행 시험 기록. 뒤의 이메일 연결·오류 시험은 Make_오류알림검증_20261216.json 참조"
 }

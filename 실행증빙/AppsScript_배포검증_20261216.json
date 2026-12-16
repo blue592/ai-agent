@@ -1,0 +1,18 @@
+{
+  "recorded_at_kst": "2026-12-16 11:24",
+  "project_name": "미션3_보너스3_야구뉴스요약",
+  "project_url": "https://script.google.com/home/projects/1RV-nALf-Q29k8eNEavhqeL_6ZFAQpqUd-i9ijt_jCTbZQONG6SeQV-nY/edit",
+  "web_app_url": "https://script.google.com/macros/s/AKfycbxxsWJ9oOxVz_9YGr4QEo68T51UsgFRbJ0Ht69DjQOOcFaBqn91rT3xYY-dEgxnP3nOsA/exec",
+  "deployment_version": 1,
+  "deployment_display_time_kst": "2026-12-16 11:19",
+  "execute_as": "본인",
+  "access": "나만",
+  "redeployment_count": 0,
+  "rollback_performed": false,
+  "original_draft_matches_uploaded_code": true,
+  "observed_editor_matches_uploaded_code": true,
+  "rendered_title": "야구뉴스요약",
+  "rendered_category": "경기",
+  "rendered_summary": "[가상뉴스] 해솔 웨이브와 새봄 팔콘스가 3대3 무승부를 기록했다. 다음 경기는 12월 6일 오후 6시로 예정됐다.",
+  "code_sha256": "19AB178DB30F87701F5D9D78DCC3155D80E561E61B2656CD6A41A664569C1D43"
+}

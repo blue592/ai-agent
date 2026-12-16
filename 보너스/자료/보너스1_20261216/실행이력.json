@@ -1,13 +1,14 @@
 {
   "B": {
     "scenarioId": 9221084,
-    "runId": "8c1c31f0dd324fc7ba3ac334e964b20f",
-    "startedKST": "2026-12-16 10:46:25",
-    "durationSeconds": 9,
+    "runId": "f82e3c3b0c7342a39c9e5c0690e9e878",
+    "startedKST": "2026-12-16 11:11:32",
+    "durationSeconds": 10,
     "operations": 13,
-    "credits": 13.9,
+    "credits": 13.94,
     "status": "Success",
-    "trigger": "Manual"
+    "trigger": "Manual",
+    "promptRevision": 2
   },
   "A": {
     "scenarioId": 9220965,

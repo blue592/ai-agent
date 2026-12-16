@@ -1,0 +1,32 @@
+{
+  "dateKst": "2026-12-16",
+  "scenarioId": 9221003,
+  "testArticleId": "BONUS2-20261216-ERR-001",
+  "errorRun": {
+    "id": "f8b5889da2cd438480f797cee744338b",
+    "startedKst": "2026-12-16 11:18:00",
+    "mode": "Manual",
+    "durationSeconds": 3,
+    "operations": 8,
+    "credits": 8.14,
+    "displayedStatus": "Success",
+    "caughtError": "Source is not valid JSON.",
+    "failedStage": "JSON 해석",
+    "recordStatus": "review_pending",
+    "alertSent": true,
+    "notionPageCreated": false
+  },
+  "replay": {
+    "id": "4bbda492694d4aa49f8bce450f3df335",
+    "startedKst": "2026-12-16 11:19:47",
+    "mode": "Replay",
+    "operations": 2,
+    "credits": 2,
+    "exists": true,
+    "additionalAiOrNotionOrEmail": false
+  },
+  "receiptEvidence": "사용자가 제공한 메일 목록·본문 캡처",
+  "restoredJsonInput": "{{9.result}}",
+  "scheduled": false,
+  "sourceScenarioChanged": false
+}
