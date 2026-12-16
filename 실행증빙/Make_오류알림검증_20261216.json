@@ -42,7 +42,7 @@
     "credits": 9.11,
     "notionPage": "https://app.notion.com/p/4389b9898124813db090d1cd806ac98f"
   },
-  "scheduledScope": "scheduled=false는 오류 시험 당시 상태. 이후 최종 활성 상태는 followupRecovery 참조",
+  "scheduledScope": "scheduled=true는 최종 활성 상태다. 오류 시험 당시에는 예약 실행을 끄고 Manual·Replay로 시험했으며, 이후 15분 간격 예약 실행을 활성화했다.",
   "followupRecovery": {
     "normalManualRunStartedKst": "2026-12-16 11:24:36",
     "status": "Success",
